@@ -8,6 +8,7 @@ Homebrew tap for Orknist packages.
 | --- | --- | --- |
 | [pmpane](https://github.com/orknist/pmpane) | Cask | macOS app to list and upgrade outdated Homebrew, npm, pip, gem, uv, and bun packages |
 | [dlpick](https://github.com/orknist/dlpick) | Formula | Terminal picker for yt-dlp formats |
+| [linkpicker](https://github.com/orknist/linkpicker) | Cask | macOS app that asks which browser should open a link |
 
 ## Install
 
@@ -15,6 +16,7 @@ Homebrew tap for Orknist packages.
 brew tap orknist/tap
 brew install --cask pmpane
 brew install dlpick
+brew install --cask linkpicker
 ```
 
 One-liners without tapping first:
@@ -22,6 +24,7 @@ One-liners without tapping first:
 ```sh
 brew install --cask orknist/tap/pmpane
 brew install orknist/tap/dlpick
+brew install --cask orknist/tap/linkpicker
 ```
 
 Upgrade:
@@ -30,6 +33,7 @@ Upgrade:
 brew update
 brew upgrade --cask pmpane
 brew upgrade dlpick
+brew upgrade --cask linkpicker
 ```
 
 `Brewfile`:
@@ -38,6 +42,7 @@ brew upgrade dlpick
 tap "orknist/tap"
 cask "pmpane"
 brew "dlpick"
+cask "linkpicker"
 ```
 
 ## Documentation
